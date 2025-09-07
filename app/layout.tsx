@@ -5,10 +5,10 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Axon33 - The secure bridge between AI and healthcare systems',
-  description: 'Axon33 is a compliance-first middleware that lets LLMs safely connect to EHRs, scheduling, and clinical workflows. One API. HIPAA guardrails. Hospital-ready.',
+  title: 'ranvr - The secure bridge between AI and healthcare systems',
+  description: 'ranvr is a compliance-first middleware that lets LLMs safely connect to EHRs, scheduling, and clinical workflows. One API. HIPAA guardrails. Hospital-ready.',
   keywords: ['AI', 'healthcare', 'HIPAA', 'EHR', 'compliance', 'middleware'],
-  authors: [{ name: 'Axon33' }],
+  authors: [{ name: 'ranvr' }],
   viewport: 'width=device-width, initial-scale=1',
 }
 

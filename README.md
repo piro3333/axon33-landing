@@ -1,6 +1,6 @@
-# Axon33 Landing Page
+# ranvr Landing Page
 
-A modern, responsive landing page for Axon33 - the secure bridge between AI and healthcare systems.
+A modern, responsive landing page for ranvr - the secure bridge between AI and healthcare systems.
 
 ## Features
 
@@ -35,11 +35,11 @@ A modern, responsive landing page for Axon33 - the secure bridge between AI and 
 ## Project Structure
 
 ```
-axon33-landing/
+ranvr-landing/
 ├── app/
 │   ├── globals.css          # Global styles and Tailwind imports
 │   ├── layout.tsx           # Root layout with metadata
-│   └── page.tsx             # Main landing page component
+│   └── page.tsx             # Main ranvr landing page component
 ├── public/                  # Static assets
 ├── package.json             # Dependencies and scripts
 ├── tailwind.config.js       # Tailwind configuration
@@ -55,7 +55,7 @@ The landing page includes the following sections:
 2. **Hero**: Main headline with call-to-action buttons
 3. **Logo Marquee**: Trusted by section with partner logos
 4. **Value Props**: Three key value propositions
-5. **Bridge Diagram**: Visual representation of the Axon33 architecture
+5. **Bridge Diagram**: Visual representation of the ranvr architecture
 6. **Feature Grid**: Detailed feature descriptions
 7. **How It Works**: Step-by-step process explanation
 8. **Pricing**: Three-tier pricing structure
@@ -80,4 +80,4 @@ npm run build
 
 ## License
 
-This project is proprietary to Axon33, Inc.
+This project is proprietary to ranvr, Inc.

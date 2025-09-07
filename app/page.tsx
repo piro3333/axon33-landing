@@ -4,10 +4,10 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Zap, ShieldCheck, Link as LinkIcon, Activity, Lock, Cpu, ArrowRight, CheckCircle2, Server, Network, FileKey2, Workflow } from "lucide-react";
 
-// Axon33 Landing Page — Light + Burnt Orange edition
+// ranvr Landing Page — Light + Burnt Orange edition
 // Palette: Light #e6e6dd (bg), Cards #f5f5f0, Border #d0d0c8, Orange #FF6B35, Blue #4F8CC9, Success #3ADE8D, Dark Text #2c2c2c
 
-export default function Axon33Landing() {
+export default function RanvrLanding() {
   return (
     <div className="min-h-screen bg-[#e6e6dd] text-[#2c2c2c]">
       <NavBar />
@@ -40,9 +40,9 @@ function NavBar() {
           <div className="relative h-7 w-7">
             <span className="absolute inset-0 rounded-lg bg-gradient-to-br from-[#FF6B35] to-[#4F8CC9] opacity-90" />
             <span className="absolute inset-[2px] rounded-md bg-[#e6e6dd]" />
-            <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-semibold tracking-wider text-[#FF6B35]">33</span>
+            <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-semibold tracking-wider text-[#FF6B35]">R</span>
           </div>
-          <span className="text-lg font-semibold tracking-tight text-[#2c2c2c]">Axon33</span>
+          <span className="text-lg font-semibold tracking-tight text-[#2c2c2c]">ranvr</span>
         </a>
         <nav className="hidden items-center gap-6 md:flex text-sm text-[#666]">
           <a href="#features" className="hover:text-[#2c2c2c] transition">Features</a>
@@ -80,7 +80,7 @@ function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="mx-auto mt-6 max-w-2xl text-center text-[#666]"
         >
-          Axon33 is a compliance-first middleware that lets LLMs safely connect to EHRs, scheduling, and clinical workflows. One API. HIPAA guardrails. Hospital-ready.
+          ranvr is a compliance-first middleware that lets LLMs safely connect to EHRs, scheduling, and clinical workflows. One API. HIPAA guardrails. Hospital-ready.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 8 }}
@@ -156,14 +156,14 @@ function BridgeDiagram() {
     <section id="diagram" className="py-20">
       <Container>
         <div className="mx-auto max-w-4xl rounded-2xl border border-[#d0d0c8] bg-[#f5f5f0] p-6 md:p-10">
-          <h2 className="text-2xl font-semibold text-[#2c2c2c]">The Axon33 Bridge</h2>
+          <h2 className="text-2xl font-semibold text-[#2c2c2c]">The ranvr Bridge</h2>
           <p className="mt-2 max-w-2xl text-[#666]">
             A compliance-first routing layer that sits between AI models and hospital systems. We validate, log, and route outputs to the right workflow — safely.
           </p>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             <DiagramCard icon={<Cpu className="h-5 w-5" />} title="LLMs & Apps" lines={["OpenAI / Anthropic", "Copilots & agents", "Custom apps"]} />
             <DiagramArrow />
-            <DiagramCard icon={<Server className="h-5 w-5" />} title="Axon33" lines={["Risk rules", "Audit chain", "PHI encryption", "Orchestration"]} center />
+            <DiagramCard icon={<Server className="h-5 w-5" />} title="ranvr" lines={["Risk rules", "Audit chain", "PHI encryption", "Orchestration"]} center />
             <DiagramArrow />
             <DiagramCard icon={<Network className="h-5 w-5" />} title="Health Systems" lines={["EHRs (Epic/Cerner)", "Scheduling & messaging", "Telehealth & payers"]} />
           </div>
@@ -221,7 +221,7 @@ function FeatureGrid() {
 
 function HowItWorks() {
   const steps = [
-    { step: 1, title: "Send a Triage Request", desc: "Your copilot posts symptoms + context to Axon33 /triage with HMAC-signed headers." },
+    { step: 1, title: "Send a Triage Request", desc: "Your copilot posts symptoms + context to ranvr /triage with HMAC-signed headers." },
     { step: 2, title: "Risk Checks & Logging", desc: "We validate, redact PHI, apply rules, and record a hash-chained audit trail." },
     { step: 3, title: "Route or Book", desc: "Safe → schedule; unclear → human review; unsafe → blocked with rationale." },
   ];
@@ -287,7 +287,7 @@ function CTA() {
         <div className="relative overflow-hidden rounded-3xl border border-[#d0d0c8] bg-gradient-to-br from-[#4F8CC9]/10 via-[#f5f5f0] to-[#FF6B35]/10 p-8 md:p-12">
           <div className="absolute right-0 top-0 -z-10 h-56 w-56 translate-x-1/3 -translate-y-1/3 rounded-full bg-[#FF6B35]/15 blur-3xl" />
           <h2 className="text-2xl font-semibold text-[#2c2c2c]">Request early access</h2>
-          <p className="mt-2 max-w-xl text-[#666]">Join the waitlist for Axon33. We're onboarding LLM partners and health systems to the private beta.</p>
+          <p className="mt-2 max-w-xl text-[#666]">Join the waitlist for ranvr. We're onboarding LLM partners and health systems to the private beta.</p>
           <form className="mt-6 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-3">
             <input className="col-span-2 rounded-xl border border-[#d0d0c8] bg-white px-4 py-3 text-sm text-[#2c2c2c] placeholder:text-[#999] focus:outline-none focus:ring-2 focus:ring-[#FF6B35]/40" placeholder="you@company.com" />
             <button className="rounded-xl bg-[#FF6B35] px-4 py-3 text-sm font-medium text-white hover:shadow">Join waitlist</button>
@@ -308,9 +308,9 @@ function Footer() {
             <div className="relative h-7 w-7">
               <span className="absolute inset-0 rounded-lg bg-gradient-to-br from-[#FF6B35] to-[#4F8CC9] opacity-90" />
               <span className="absolute inset-[2px] rounded-md bg-[#e6e6dd]" />
-              <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-semibold tracking-wider text-[#FF6B35]">33</span>
+              <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-semibold tracking-wider text-[#FF6B35]">R</span>
             </div>
-            <span className="font-semibold text-[#2c2c2c]">Axon33</span>
+            <span className="font-semibold text-[#2c2c2c]">ranvr</span>
           </div>
           <p className="mt-3 max-w-sm text-[#666]">The secure bridge between AI and healthcare systems.</p>
         </div>
@@ -333,7 +333,7 @@ function Footer() {
           </div>
         </div>
         <div className="md:text-right">
-          <p className="text-[#666]">© {new Date().getFullYear()} Axon33, Inc.</p>
+          <p className="text-[#666]">© {new Date().getFullYear()} ranvr, Inc.</p>
         </div>
       </Container>
     </footer>
